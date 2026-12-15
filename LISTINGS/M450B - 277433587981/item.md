@@ -8,4 +8,4 @@ _Rare Clean Pair Ward Beck M450B summing amplifier Program amplifier card WBS_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/277433587981
 
-![M450B - Program Summing Amplifier - 277433587981 - 01.jpg](<M450B - Program Summing Amplifier - 277433587981 - 01.jpg>)
+![M450B - Program Summing Amplifier - 277433587981 - 01.jpg](<277433587981 - 01.jpg>)

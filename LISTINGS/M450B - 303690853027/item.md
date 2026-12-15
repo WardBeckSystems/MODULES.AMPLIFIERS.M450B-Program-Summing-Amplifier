@@ -21,7 +21,7 @@ _Ward Beck WBS M450B program summing amplifier amp card_
 
 Ward Beck WBS M450B program summing amplifier amp card. Ward Beck WBS M450B program summing amplifier amp card Comes with edge connector.
 
-![M450B - Program Summing Amplifier - 303690853027 - 01.jpg](<M450B - Program Summing Amplifier - 303690853027 - 01.jpg>)
-![M450B - Program Summing Amplifier - 303690853027 - 02.jpg](<M450B - Program Summing Amplifier - 303690853027 - 02.jpg>)
-![M450B - Program Summing Amplifier - 303690853027 - 03.jpg](<M450B - Program Summing Amplifier - 303690853027 - 03.jpg>)
-![M450B - Program Summing Amplifier - 303690853027 - 04.jpg](<M450B - Program Summing Amplifier - 303690853027 - 04.jpg>)
+![M450B - Program Summing Amplifier - 303690853027 - 01.jpg](<303690853027 - 01.jpg>)
+![M450B - Program Summing Amplifier - 303690853027 - 02.jpg](<303690853027 - 02.jpg>)
+![M450B - Program Summing Amplifier - 303690853027 - 03.jpg](<303690853027 - 03.jpg>)
+![M450B - Program Summing Amplifier - 303690853027 - 04.jpg](<303690853027 - 04.jpg>)

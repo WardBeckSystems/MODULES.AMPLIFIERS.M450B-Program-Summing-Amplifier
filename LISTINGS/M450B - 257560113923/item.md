@@ -21,5 +21,5 @@ _Ward Beck Audio Mixing Summing Amplifier Pair M450B Tested_
 
 Ward Beck Audio Mixing Summing Amplifier Pair M450B Tested. 1- Pair Ward Beck Audio Mixing Summing Amplifier Pair M450B Tested with console 1- Pair Ward Beck Audio Mixing Summing Amplifier Pair M450B Tested with console
 
-![M450B - Program Summing Amplifier - 257560113923 - 01.jpg](<M450B - Program Summing Amplifier - 257560113923 - 01.jpg>)
-![M450B - Program Summing Amplifier - 257560113923 - 02.jpg](<M450B - Program Summing Amplifier - 257560113923 - 02.jpg>)
+![M450B - Program Summing Amplifier - 257560113923 - 01.jpg](<257560113923 - 01.jpg>)
+![M450B - Program Summing Amplifier - 257560113923 - 02.jpg](<257560113923 - 02.jpg>)
