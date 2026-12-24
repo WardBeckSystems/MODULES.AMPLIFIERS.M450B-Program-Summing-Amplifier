@@ -16,6 +16,13 @@ _Ward Beck Audio Mixing Summing Amplifier Pair M450B Tested_
 |---|---|---|
 | 2026|59-12-14 | 18.00 USD | LIVE |
 | 2026|59-12-14 | 122.25 CAD | LIVE |
+| 2026|59-12-15 | 122.62 CAD | LIVE |
+| 2026|59-12-16 | 122.60 CAD | LIVE |
+| 2026|59-12-17 | 123.11 CAD | LIVE |
+| 2026|59-12-18 | 122.75 CAD | LIVE |
+| 2026|59-12-19 | 122.66 CAD | LIVE |
+| 2026|59-12-22 | 122.17 CAD | LIVE |
+| 2026|59-12-23 | 121.96 CAD | LIVE |
 
 ## Description
 

@@ -16,6 +16,13 @@ _Pair Ward Beck WBS M450B program summing amplifier amp card_
 |---|---|---|
 | 2026|59-12-14 | 6.00 USD | LIVE |
 | 2026|59-12-14 | 359.55 CAD | LIVE |
+| 2026|59-12-15 | 360.65 CAD | LIVE |
+| 2026|59-12-16 | 360.60 CAD | LIVE |
+| 2026|59-12-17 | 362.08 CAD | LIVE |
+| 2026|59-12-18 | 361.03 CAD | LIVE |
+| 2026|59-12-19 | 360.78 CAD | LIVE |
+| 2026|59-12-22 | 359.33 CAD | LIVE |
+| 2026|59-12-23 | 358.70 CAD | LIVE |
 
 ## Description
 
